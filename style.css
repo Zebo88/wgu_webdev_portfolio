@@ -1,0 +1,179 @@
+:root {
+    --whitegreen: #eefff6;
+    --lightgreen: #DDF4E7;
+    --green: #c0f1d6;
+    --darkgreen: #67C090;
+    --blue: #26667F;
+    --darkblue: #0e3760;
+}
+body {
+    background-color: var(--whitegreen);
+    font-family: Arial, Helvetica, sans-serif;
+}
+/* Header Section */
+header {
+    text-align: center;
+    margin: 5px 10px;
+    justify-content: center;
+}
+header > p > a {
+    color: var(--blue);
+}
+header > p > a:visited {
+    color: var(--darkblue);
+}
+header > p > a:hover {
+    color: var(--green);
+}
+
+/* Nav Section */
+.nav-links {
+    display: flex;
+    justify-content: center;
+    margin: 20px 10px 15px;
+}
+nav > a {
+    width: 100px;
+    text-align: center;
+    align-content: center;
+    margin: 0px 5px;
+    padding: 5px 10px;
+    border-radius: 2px;
+    background-color: var(--darkgreen);
+    text-decoration: none;
+    color: var(--darkblue);
+}
+nav > a:hover {
+    color: var(--lightgreen);
+}
+
+/* Content Section */
+.section-container {
+    margin: 10px;
+}
+ul {
+    list-style-type: square;
+}
+li::marker {
+    color: var(--darkblue);
+}
+table {
+    margin-bottom: 30px;
+    border-collapse: collapse;
+}
+caption {
+    margin-bottom: 5px;
+}
+table, th, tr {
+    border: 2px solid var(--darkblue);
+    padding: 5px;
+}
+tr:nth-child(odd) {
+    background-color: var(--green);
+}
+th {
+    background-color: var(--whitegreen);
+}
+td {
+    border-left: 2px solid var(--darkblue);
+    padding: 5px 10px;
+}
+
+#current-date {
+    margin: 10px;
+}
+
+.career-section {
+    text-align: center;
+}
+#profile-pic {
+    width: 20vw;
+}
+#contact-section {
+    margin: 20px 20px 30px;
+    padding: 10px 10px 20px;
+    background-color: var(--green);
+}
+.video {
+    width: 25vw;
+}
+.citation {
+    color: #aaa;
+    font-size: small;
+}
+form * {
+    margin: 5px;
+}
+label {
+   width: 150px;
+   display: inline-block;
+   text-align: right;
+   margin-right: 8px;
+}
+input[type=text], input[type=email], input[type="tel"] {
+   box-sizing: border-box;
+   width: 200px;
+   padding: 5px;
+   border: 1px solid #aaa;
+   border-radius: 4px;
+}
+input[type=email]:user-invalid, input[type="tel"]:user-invalid {
+    border-color: red;
+}
+
+.contact-message-label{
+    text-align: center;
+}
+.radio-label {
+    width: 60px;
+    text-align: left;
+}
+.contact-method-label {
+    width: 200px;
+}
+select {
+   box-sizing: border-box;
+   width: 100px;
+   padding: 5px;
+   border: 1px solid #aaa;
+   border-radius: 4px;
+}
+input[type="submit"] {
+    background-color: var(--darkgreen);
+    border-radius: 3px;
+    border-color: var(--darkgreen);
+    margin-top: 20px;
+    padding: 5px;
+    width: 75px;
+    color: var(--darkblue);
+}
+input[type="submit"]:hover {
+    color: var(--lightgreen);
+    cursor: pointer;
+}
+/* Footer Section */
+.footer {
+    display: flex;
+    justify-content: center;
+    margin: 10px;
+    color: var(--darkblue);
+}
+
+@media screen and (max-width:550px) {
+    textarea {
+        box-sizing: border-box;
+        width: 90%;
+    }
+}
+
+@media screen and (max-width: 800px) {
+    .video {
+        width: 50vw;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .video {
+        width: 90vw;
+    }
+}

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Zach Fullmer - Career Goals</title>
+</head>
+<body>
+  <header>
+    <h1>My Career Goals</h1>
+  </header>
+
+  <nav class="nav-links">
+    <a href="resume.html">Resume</a>&nbsp;
+    <a href="cover-letter.html">Cover Letter</a>&nbsp;
+    <a href="career-goals.html">Career Goals</a>
+  </nav>
+
+  <main>
+    <hr>
+    <section class="career-section">
+      <h2>My Vision</h2>
+      <img src="media/Circle Profile Pic.png" alt="Zach Fullmer" id="profile-pic">
+
+      <h3>Hear about my career goals:</h3>
+      <audio controls>
+        <source src="media/CareerGoal.mp3" type="audio/mp3">
+        Your browser does not support the audio element.
+      </audio>
+
+      <div id="video-container">
+        <h3>Watch what I want to be able to do as a Software Engineer:</h3>
+        <video controls class="video">
+          <source src="/media/softwareengineervideo.mp4">
+        </video>
+        <p class="citation">“Software engineer power.” YouTube, uploaded by naturefeel95, 8 Aug, 2023, https://www.youtube.com/shorts/iV560-byxVk.</p>
+      </div>
+      
+    </section>
+
+    <section id="contact-section" class="career-section">
+      <h2>Contact Me</h2>
+      <form action="https://wp.zybooks.com/form-viewer.php" method="POST">
+        <label for="firstName">First Name:</label>
+        <input type="text" id="firstName" name="first_name" required><br>
+
+        <label for="lastName">Last Name:</label>
+        <input type="text" id="lastName" name="last_name" required><br>
+
+        <label for="company">Company Name:</label>
+        <input type="text" id="company" name="company_name"><br>
+
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email_address" placeholder="johndoe@gmail.com" required><br>
+
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone_number" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" placeholder="e.g., 123-456-7890"><br>
+
+        <label for="message" class="contact-message-label">Message:</label><br>
+        <textarea id="message" name="message" rows="4" cols="50" required></textarea><br>
+
+        <legend>Best Contact Time:</legend>
+        <input type="radio" id="am" name="contact_time" value="a.m.">
+        <label for="am" class="radio-label">a.m.</label><br>
+        <input type="radio" id="pm" name="contact_time" value="p.m.">
+        <label for="pm" class="radio-label">p.m.</label><br>
+        <input type="radio" id="anytime" name="contact_time" value="anytime">
+        <label for="anytime" class="radio-label">anytime</label><br>
+
+        <label for="contact_method" class="contact-method-label">Preferred Contact Method:</label>
+        <select id="contact_method" name="contact_method">
+            <option value="phone">Phone</option>
+            <option value="email">Email</option>
+            <option value="text">Text</option>
+        </select><br>
+
+        <input type="submit" value="Submit">
+      </form>
+    </section>
+
+    <hr>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2025 Zach Fullmer</p>
+  </footer>
+
+</body>
+</html>

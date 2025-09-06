@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Zach Fullmer - Resume</title>
+</head>
+<body>
+  <header>
+    <h1>Zach Fullmer</h1>
+    <p>West Jordan, Utah&nbsp;| zbfull1@wgu.edu&nbsp;| <a href="https://www.linkedin.com/in/zacharyfullmer/">LinkedIn</a></p>
+  </header>
+
+  <nav class="nav-links">
+    <a href="resume.html">Resume</a>
+    <a href="cover-letter.html">Cover Letter</a>
+    <a href="career-goals.html">Career Goals</a>
+  </nav>
+
+  <main>
+    <hr>
+    <section class="section-container">
+      <h2>Summary</h2>
+      <p>A dedicated and <span>results-oriented</span> professional transitioning from a successful management career into software engineering. <br>I have a solid foundation in database management, including proficiency in MS SQL Server and MySQL, along with hands-on experience in <span>full-stack</span> web development using the PERN stack (Postgres, Express, React, Node.js).</p>
+    </section>
+
+    <section class="section-container">
+      <h2>Education</h2>
+      <article>
+        <h3>Western Governors University</h3>
+        <p>Bachelor of Science, <em>Software Engineering</em>, 2029</p>
+        <p>Relevant Courses:</p>
+        <ol>
+          <li>Introduction to Programming with Python</li>
+          <li>Business Leadership - IT</li>
+          <li>Web Development Fundamentals</li>
+          <li>Data Structures</li>
+        </ol>
+      </article>
+    </section>
+
+    <section class="section-container">
+      <h2>Skills</h2>
+      <ul>
+        <li>HTML and CSS</li>
+        <li>JavaScript</li>
+        <li><strong>Web Development Fundamentals</strong></li>
+        <li>Python</li>
+        <li>Business Leadership</li>
+      </ul>
+    </section>
+
+    <section class="section-container">
+      <h2>Work Experience</h2>
+      <article>
+        <h3>Content Data Specialist, Supervisor at Ancestry.com</h3>
+        <p>November 2022 - Current</p>
+        <ul>
+          <li>Manage a team of 2 on-site and 3 internationally-based data specialists.</li>
+          <li>Balanced training 3 new team members while completing an average of 28 projects/month.</li>
+          <li>Manage the Data Structure project and request queues and ensure projects are assigned/completed correctly.</li>
+          <li>Primary resource for the French BMD table and view creation side of the Handwriting Recognition process.</li>
+          <li>Structure and manage the index data for all collections that Ancestry publishes to the site using a MySQL database.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="section-container">
+      <h2>Project Table</h2>
+      <table>
+        <caption>Key Projects</caption>
+        <thead>
+          <tr>
+            <th>Project Name</th>
+            <th>Role</th>
+            <th>Technologies Used</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>E-commerce Site</td>
+            <td>Designer and Developer</td>
+            <td>HTML, CSS, JavaScript, Node.js, Express.js, PostgreSQL, and React</td>
+            <td>Complete</td>
+          </tr>
+          <tr>
+            <td>Personal Portfolio</td>
+            <td>Designer and Developer</td>
+            <td>HTML, CSS, JavaScript</td>
+            <td>In Progress</td>
+          </tr>
+          <tr>
+            <td>Chat App</td>
+            <td>Developer</td>
+            <td>HTML, CSS, JavaScript, Node.js, Express.js, PostgreSQL, and React</td>
+            <td>In Progress</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <div id="current-date"></div>
+
+    <script>
+      const currentDateDiv = document.getElementById("current-date");
+      const todaysDate = new Date();
+      currentDateDiv.innerHTML = todaysDate.toLocaleDateString();
+
+      console.log("This is Zach Fullmer's Resume page!");
+    </script>
+    <hr>
+
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2025 Zach Fullmer</p>
+  </footer>
+
+</body>
+</html>
